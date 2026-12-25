@@ -1,5 +1,7 @@
 # CookWise AI — Full Stack Mobile Prototype & Submission
 
+[Deployment guide](DEPLOYMENT.md) · [MIT license](LICENSE)
+
 > **Hiring Assignment for RightSol**  
 > **Candidate Implementation Overview**
 
